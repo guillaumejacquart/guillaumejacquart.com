@@ -1,13 +1,13 @@
 :root {
   color-scheme: light;
 
-  --gj-brand: #7611a6;
-  --gj-brand-hover: #5d0d84;
-  --gj-brand-soft: #f3e8fa;
+  --gj-brand: #0f766e;
+  --gj-brand-hover: #115e59;
+  --gj-brand-soft: #ccfbf1;
   --gj-brand-ink: #ffffff;
 
-  --gj-accent: #c561f6;
-  --gj-accent-deep: #1c0056;
+  --gj-accent: #14b8a6;
+  --gj-accent-deep: #134e4a;
 
   --gj-canvas: #fafaf9;
   --gj-surface: #f4f4f5;
@@ -20,7 +20,7 @@
   --gj-faint: #a1a1aa;
   --gj-on-image: #ffffff;
 
-  --gj-ring: #7611a6;
+  --gj-ring: #0f766e;
 
   --gj-ok: #059669;
   --gj-ok-soft: #ecfdf5;
