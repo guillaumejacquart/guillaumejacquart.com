@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   --gj-brand: #7611a6;
   --gj-brand-hover: #5d0d84;
@@ -40,43 +40,4 @@
 
   --gj-font-sans: var(--font-public-sans, "Public Sans"), system-ui, -apple-system, "Segoe UI", sans-serif;
   --gj-font-brand: var(--font-rubik, "Rubik"), system-ui, -apple-system, "Segoe UI", sans-serif;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --gj-brand: #c561f6;
-    --gj-brand-hover: #a855f7;
-    --gj-brand-soft: #2e1540;
-    --gj-brand-ink: #ffffff;
-
-    --gj-accent: #c561f6;
-    --gj-accent-deep: #e9d5ff;
-
-    --gj-canvas: #09090b;
-    --gj-surface: #131316;
-    --gj-card: #18181b;
-    --gj-elevated: #27272a;
-    --gj-line: #27272a;
-
-    --gj-ink: #f4f4f5;
-    --gj-muted: #d4d4d8;
-    --gj-faint: #a1a1aa;
-    --gj-on-image: #ffffff;
-
-    --gj-ring: #c561f6;
-
-    --gj-ok: #34d399;
-    --gj-ok-soft: #064e3b;
-    --gj-warn: #fbbf24;
-    --gj-warn-soft: #451a03;
-    --gj-danger: #f87171;
-    --gj-danger-soft: #450a0a;
-
-    --gj-shadow-card:
-      0 1px 2px rgb(0 0 0 / 0.4),
-      0 1px 3px rgb(0 0 0 / 0.5);
-    --gj-shadow-card-hover:
-      0 4px 6px -1px rgb(0 0 0 / 0.5),
-      0 12px 24px -6px rgb(0 0 0 / 0.6);
-  }
 }
